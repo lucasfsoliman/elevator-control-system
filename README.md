@@ -1,4 +1,4 @@
-# Project Name
+# Elevator-control-system
 
 ## Overview
 Control logic of an elevator developed using C/C++ and simulated in Wokwi as a final project of the microprocessors undergraduate course.
